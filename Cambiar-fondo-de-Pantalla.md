@@ -18,7 +18,7 @@
 
 ## Paso 4
 
-### Con el atajo de teclado **Ctrl + Shift + R** se reiniciaria la configuración y ya debería estar funcionando!👍
+### Con el atajo de teclado **Windows + Shift + R** se reiniciaria la configuración y ya debería estar funcionando!👍
 
 
 
